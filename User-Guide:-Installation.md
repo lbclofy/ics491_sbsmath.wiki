@@ -1,6 +1,6 @@
 Installation/Running:
 
-1. Install Corona SDK. If you have already installed Corona SDK, skip to step 2
+1. Install Corona SDK. If you have already installed Corona SDK, skip to step 2 
 
 a. Go to https://coronalabs.com/ 
 
@@ -13,7 +13,7 @@ d. Download Corona SDK
 e. After the download is complete, double click on the download and install Corona SDK  
 
 
-2. Downloading the program.
+2. Downloading the program. 
 
 a. From the GitHub program page, select 'Download zip file'
 
@@ -22,7 +22,7 @@ b. After the zip file has been downloaded, unzip the file.
 c. Move the resulting folder to a desired location in your file system  
 
 
-3. Running the program
+3. Running the program 
 
 a. Open Corona SDK
 
