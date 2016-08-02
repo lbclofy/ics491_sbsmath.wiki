@@ -1,6 +1,6 @@
 Installation/Running:
 
-I. Install Corona SDK. If you have already installed Corona SDK, skip to step 2 
+I. Install Corona SDK. If you have already installed Corona SDK, jump to step II 
 
 a. Go to https://coronalabs.com/ 
 
