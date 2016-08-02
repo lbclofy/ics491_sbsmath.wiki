@@ -16,6 +16,12 @@ c. Note: There is currently no password recovery system if you forget your passw
 
 **III. Starting the Lessons**
 
-a. While you may technically start with any lesson you like, we recommend starting with Lesson 1. To do this, press the leftmost circle with a '1' inside.
+a. You may technically start with any lesson you like, we recommend starting with Lesson 1.
 
-b.
+b. To start a lesson, select the circle with the number of the lesson you desire to start.
+
+c. To return to the lesson selection, select the three bars in the upper-right of the screen.
+
+**IV. Engaging in Interactive Lessons**
+
+a. 
