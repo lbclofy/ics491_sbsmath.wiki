@@ -28,5 +28,5 @@ a. In Lessons 3 and 4, determine which side of the screen has more animals, and 
 
 b. In Lessons 5, 6, 7, 8, 9 and 10, determine the number of items that must be in the bucket marked by a '?', and use the arrows on the right side of the screen to select the desired number, then press the check mark.
 
-c. In Lesson 11, 
+c. In Lesson 11, determine the time by looking where the clock hands are pointing, then use the arrows on the right to select the desired time, then press the check mark.
 
