@@ -15,7 +15,11 @@ e. After the download is complete, double click on the download and install Coro
 
 2. Downloading the program.
 
-a. From the GitHub program page, 
+a. From the GitHub program page, select 'Download zip file'
+
+b. After the zip file has been downloaded, unzip the file.
+
+c. Move the resulting folder to a desired location in your file system  
 
 
 3. Running the program
@@ -26,7 +30,7 @@ b. Select the 'Open' icon in the launch window
 
 c. In your file system, locate the folder containing this program, and open the folder
 
-d. The program will launch
+d. The program will launch  
 
 
 
