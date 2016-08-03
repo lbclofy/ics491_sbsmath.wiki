@@ -18,9 +18,11 @@ d. Click on 'Download' for Corona SDK
 
 e. After the download is complete, double click on the download and go though the installation manager  
 
+![](https://cloud.githubusercontent.com/assets/17323293/17357857/9b507fae-58fa-11e6-9702-5037182217de.png)
+
 **II. Downloading the program.**
 
-a. From the GitHub program page, select 'Download zip file'
+a. From the GitHub program release page, select 'Download zip file'
 
 b. After the zip file has been downloaded, unzip the file.
 
