@@ -6,6 +6,8 @@ a. Go to https://coronalabs.com/
 
 b. Enter your email and select 'Download Free SDK' 
 
+![](https://cloud.githubusercontent.com/assets/17323293/17357624/7ab113c2-58f9-11e6-8ad1-5b720edb537a.png)
+
 c. Register an account, or login to a pre-existing account
 
 d. Download Corona SDK
