@@ -42,3 +42,5 @@ b. In Lessons 5, 6, 7, 8, 9 and 10, determine the number of items that must be i
 
 c. In Lesson 11, determine the time by looking where the clock hands are pointing, then use the arrows on the right to select the desired time, then press the check mark.
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358543/37f8b706-58fe-11e6-83b2-dc8d5bee5a74.png)
+
