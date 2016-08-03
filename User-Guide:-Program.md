@@ -34,6 +34,8 @@ c. To return to the lesson selection, select the three bars in the upper-right o
 
 a. In Lessons 3 and 4, determine which side of the screen has more animals, and drag the appropriate symbol to the center of the screen.
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358477/df259dc4-58fd-11e6-9a59-54610434720f.png)
+
 b. In Lessons 5, 6, 7, 8, 9 and 10, determine the number of items that must be in the bucket marked by a '?', and use the arrows on the right side of the screen to select the desired number, then press the check mark.
 
 c. In Lesson 11, determine the time by looking where the clock hands are pointing, then use the arrows on the right to select the desired time, then press the check mark.
