@@ -24,6 +24,8 @@ a. You may start with any lesson you like, but we recommend starting with Lesson
 
 b. To start a lesson, select the circle with the number of the lesson you desire to start.
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358370/62d62ac2-58fd-11e6-898d-256b6f3dd5f4.png)
+
 c. To return to the lesson selection, select the three bars in the upper-right of the screen.
 
 **IV. Engaging in Interactive Lessons**
