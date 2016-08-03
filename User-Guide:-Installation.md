@@ -10,9 +10,11 @@ b. Enter your email and select 'Download Free SDK'
 
 c. Register an account, or login to a pre-existing account
 
+![](https://cloud.githubusercontent.com/assets/17323293/17357742/f829eafe-58f9-11e6-8bdd-4037049a14f3.png)
+
 d. Download Corona SDK
 
-e. After the download is complete, double click on the download and install Corona SDK  
+e. After the download is complete, double click on the download and go though the installation manager  
 
 **II. Downloading the program.**
 
