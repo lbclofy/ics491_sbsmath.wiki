@@ -36,6 +36,8 @@ a. Open Corona SDK
 
 b. Select the 'Open' icon in the launch window
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358133/ff39f7c4-58fb-11e6-98ba-534980900a21.png)
+
 c. In your file system, locate the folder containing this program, and open the folder
 
 d. The program will launch  
