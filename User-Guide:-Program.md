@@ -4,11 +4,15 @@ How to Use the Program
 
 a. At the launch page, enter a new username and password
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358342/20f84a0e-58fd-11e6-8afc-592e09158cbc.png)
+
 b. Press 'Register'.
 
 **II. Logging In**
 
 a. At the launch page, enter your username and password
+
+![](https://cloud.githubusercontent.com/assets/17323293/17358342/20f84a0e-58fd-11e6-8afc-592e09158cbc.png)
 
 b. Press 'Login'
 
