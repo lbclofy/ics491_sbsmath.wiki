@@ -40,6 +40,8 @@ b. Select the 'Open' icon in the launch window
 
 c. In your file system, locate the folder containing this program, and open the folder
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358228/8a29efba-58fc-11e6-9b75-15b2757a30b7.png)
+
 d. The program will launch  
 
 
