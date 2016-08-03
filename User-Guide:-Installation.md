@@ -24,6 +24,8 @@ e. After the download is complete, double click on the download and go though th
 
 a. From the GitHub program release page, select 'Download zip file'
 
+![](https://cloud.githubusercontent.com/assets/17323293/17357998/292a26ea-58fb-11e6-8b96-6a1c247c0c28.png)
+
 b. After the zip file has been downloaded, unzip the file.
 
 c. Move the resulting folder to a desired location in your file system  
