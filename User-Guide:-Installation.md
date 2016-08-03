@@ -12,7 +12,9 @@ c. Register an account, or login to a pre-existing account
 
 ![](https://cloud.githubusercontent.com/assets/17323293/17357742/f829eafe-58f9-11e6-8bdd-4037049a14f3.png)
 
-d. Download Corona SDK
+d. Click on 'Download' for Corona SDK
+
+![](https://cloud.githubusercontent.com/assets/17323293/17357779/283b111e-58fa-11e6-8602-de751fcc86ed.png)
 
 e. After the download is complete, double click on the download and go though the installation manager  
 
