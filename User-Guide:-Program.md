@@ -28,6 +28,8 @@ b. To start a lesson, select the circle with the number of the lesson you desire
 
 c. To return to the lesson selection, select the three bars in the upper-right of the screen.
 
+![](https://cloud.githubusercontent.com/assets/17323293/17358409/95e4c4d2-58fd-11e6-8864-380b669e4dc2.png)
+
 **IV. Engaging in Interactive Lessons**
 
 a. In Lessons 3 and 4, determine which side of the screen has more animals, and drag the appropriate symbol to the center of the screen.
